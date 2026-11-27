@@ -16,13 +16,118 @@ My current research focuses on **hybrid natural fibre–carbon fibre reinforced 
 - Structural health monitoring and sensor integration
 
 ### 🛠️ Engineering Projects
-*Selected projects and documentation coming soon.*
+1. Vibration-Assisted Pre-stressing Composite Fabrication Apparatus
+Materials Processing | Mechanical Design | Instrumentation | In Development
+
+Development of a custom fabrication platform for hybrid natural fibre–carbon fibre/epoxy composites, integrating controlled fibre prestressing and vibration-assisted consolidation.
+
+Designed and fabricated a mechanical platform for controlled composite processing.
+
+Developing distributed accelerometer-based monitoring of vibration characteristics across the fabrication bed.
+
+Integrating individual load-cell measurements for fibre prestress monitoring and load cells for platen force measurement.
+
+Exploring the influence of processing conditions on composite consolidation, void content and mechanical properties.
+
+2. DIY Digital Image Correlation (DIC) System
+Computer Vision | Experimental Mechanics | DICe | Optical Measurement
+
+Development of a low-cost, camera-based optical measurement system for strain and deformation analysis.
+
+Implemented camera calibration using OpenCV and ChArUco/checkerboard targets.
+
+Developed image-processing workflows for camera calibration, lens distortion correction and reprojection-error analysis.
+
+Exploring camera-based deformation measurement and correlation with conventional strain measurement techniques.
+
+Using a SAMSUNG A52 camera as the imaging platform.
+
+3. Custom Strain-gauge BF350 Based Strain Measurement & Calibration System
+Experimental Mechanics | Electronics | Embedded Systems | Instrumentation
+
+Design and development of a custom strain measurement system for mechanical characterization and validation of fibre-reinforced composite materials.
+
+Designed and fabricated a custom Wheatstone-bridge measurement circuit using BF350 strain gauges, including precision soldering and compact electronic packaging.
+
+Developed custom ESP32 firmware for strain acquisition and data logging.
+
+Investigated thermal drift and measurement stability through experimental trials and circuit-level improvements.
+
+Integrated temperature and humidity monitoring to investigate environmental influences on measurement reliability.
+
+Developed a low-cost visual calibration methodology using a bending ruler and computer vision: detecting its deflected profile, estimating the corresponding mechanical strain, and correlating it with strain-gauge measurements.
+
+Working towards cross-validation of strain measurements against UTM and optical measurements.
+
+4. Automated Composite Specimen Cutting System
+Mechanical Fabrication | Motion Control | Embedded Systems
+
+Development of a motorized specimen preparation system designed to produce consistent composite samples for mechanical testing.
+
+Constructed a single-axis cutting platform integrating a NEMA 17 stepper motor and 775 DC spindle motor.
+
+Implemented controlled saw movement and specimen positioning.
+
+Developed blade speed control and sensor-based RPM monitoring.
+
+Implemented safety features for controlled operation.
+
+Designed to support repeatable preparation of specimens for tensile, flexural, compression and interlaminar shear testing.
+
+5. Embedded Vibration & Force Monitoring and Data Acquisition System
+ESP32 | Distributed Sensor Networks | Instrumentation | Embedded Control
+
+Development of an integrated embedded monitoring and control architecture for the composite fabrication apparatus, combining distributed sensing systems with a centralized dashboard.
+
+Developed a distributed accelerometer array using MPU6050 sensors to monitor vibration characteristics across the fabrication bed.
+
+Integrated a load-cell array for real-time monitoring of individual fibre-bundle prestress.
+
+Developed a separate platen-force measurement array using 50 kg pancake load cells to monitor compression forces between the platens.
+
+Implemented ESP32-based sensor interfacing, data acquisition and communication firmware.
+
+Developing a centralized dashboard for real-time visualization, monitoring and control of the apparatus and its integrated subsystems.
+
+Designed the acquisition architecture to consolidate vibration, fibre-prestress and platen-force measurements within a unified monitoring interface.
+
+6. Spotify-to-YouTube Playlist Automation
+Python | Computer Vision | Automation | Work in Progress
+
+An independent software project exploring computer-vision-assisted navigation of Spotify's interface to collect liked tracks and automate the creation of a corresponding YouTube playlist.
 
 ### 💻 Technical Skills
-- **Materials & Manufacturing:** Composite fabrication, vacuum bagging, resin infusion, mechanical testing
-- **Experimental Systems:** Strain gauges, digital image correlation, sensor integration, data acquisition
-- **Embedded Systems:** ESP32, microcontrollers, sensor interfacing, firmware development
-- **Engineering Software:** SolidWorks, ANSYS, MATLAB, Python, COMSOL
+🧪 Materials Engineering & Manufacturing
+- Fibre-reinforced polymer composite fabrication
+- Vacuum bagging and resin infusion (VARTM)
+- Natural fibre–synthetic fibre hybrid composites
+- Mould fabrication and specimen preparation
+- Mechanical characterization of engineering materials
+⚙️ Mechanical Design & Simulation
+- 3D CAD modelling and mechanical assembly — SolidWorks
+- Computational structural analysis — ANSYS
+- Computational fluid dynamics — ANSYS Fluent
+- Finite element analysis — ABAQUS
+- Multiphysics simulation — COMSOL
+📐 Experimental Mechanics & Characterization
+- Universal Testing Machine (UTM) testing
+- Strain gauge instrumentation and Wheatstone bridges
+- Digital Image Correlation (DIC) development
+- Camera calibration and image-based measurement
+- Mechanical testing and experimental data analysis
+🔌 Electronics, Instrumentation & Embedded Systems
+- ESP32 microcontroller development
+- Sensor interfacing and integration
+- MPU6050 inertial measurement units
+- HX711 load-cell signal acquisition
+- Load-cell-based force measurement
+- Stepper motor control and electromechanical integration
+- Experimental data acquisition systems
+💻 Programming & Data Analysis
+- Python — OpenCV, image processing and data analysis
+- MATLAB
+- C/C++ and microcontroller firmware development
+- Origin — experimental data analysis and visualization
 
 ### 🎓 Academic Background
 - MSc Student — Materials and Metallurgical Engineering, BUET
@@ -31,7 +136,7 @@ My current research focuses on **hybrid natural fibre–carbon fibre reinforced 
 
 ### 📫 Get in Touch
 For research collaborations and academic inquiries, feel free to reach out via email.
-
+akif.h.khan99@gmail.com
 
 
 
